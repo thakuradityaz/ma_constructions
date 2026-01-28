@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om Residency | Premium 2 & 3 BHK Apartments</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        :root {
+            --primary: #62886e;
+            --primary-light: #3a8d55;
+            --secondary: #d4af37;
+            --secondary-light: #e4c45c;
+            --dark: #5f8f6f;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+            --gray-light: #e9ecef;
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.15);
+            --border-radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2.8rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: var(--secondary);
+        }
+
+        h3 {
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            color: var(--gray);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background-color: var(--secondary);
+            color: white;
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-light);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            box-shadow: 0 4px 15px rgba(42, 110, 63, 0.2);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-light);
+            box-shadow: 0 10px 25px rgba(42, 110, 63, 0.3);
+        }
+
+        /* Form Messages */
+        .form-message {
+            padding: 15px 20px;
+            margin-bottom: 25px;
+            border-radius: var(--border-radius);
+            font-weight: 500;
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .form-message.success {
+            background-color: rgba(72, 187, 120, 0.1);
+            color: #155724;
+            border: 1px solid rgba(72, 187, 120, 0.2);
+            display: block;
+        }
+
+        .form-message.error {
+            background-color: rgba(220, 53, 69, 0.1);
+            color: #721c24;
+            border: 1px solid rgba(220, 53, 69, 0.2);
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            padding: 10px 0;
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            font-size: 2.2rem;
+            color: var(--secondary);
+            margin-right: 10px;
+        }
+
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--secondary);
+        }
+
+        .logo-text span {
+            color: var(--dark);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 40px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            font-size: 1.05rem;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+
+        .nav-links a.active {
+            color: var(--primary);
+        }
+
+        .nav-links a.active:after {
+            width: 100%;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            font-size: 1.8rem;
+            color: var(--dark);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(10, 44, 94, 0.85), rgba(10, 44, 94, 0.9)), url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background: linear-gradient(rgba(26, 71, 42, 0.85), rgba(42, 110, 63, 0.9)), url('');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            color: white;
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero h1 span {
+            color: var(--secondary);
+        }
+
+        .hero p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .hero .btn {
+            padding: 16px 40px;
+            font-size: 1.1rem;
+        }
+
+        /* Project Highlights */
+        .highlights {
+            background-color: var(--light);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            display: inline-block;
+        }
+
+        .section-header h2:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .highlight-card {
+            background-color: white;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .highlight-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background-color: var(--secondary);
+        }
+
+        .highlight-icon {
+            width: 80px;
+            height: 80px;
+            background-color: rgba(42, 110, 63, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: var(--primary);
+            font-size: 2rem;
+            transition: var(--transition);
+        }
+
+        .highlight-card:hover .highlight-icon {
+            background-color: var(--primary);
+            color: white;
+            transform: rotate(15deg) scale(1.1);
+        }
+
+        /* Apartments Section */
+        .apartments {
+            background-color: white;
+        }
+
+        .apartments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .apartment-card {
+            background-color: var(--light);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .apartment-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .apartment-img {
+            height: 250px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .apartment-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .apartment-card:hover .apartment-img img {
+            transform: scale(1.1);
+        }
+
+        .apartment-content {
+            padding: 25px;
+        }
+
+        .apartment-type {
+            display: inline-block;
+            background-color: rgba(212, 175, 55, 0.1);
+            color: var(--secondary);
+            padding: 6px 15px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .apartment-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .apartment-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .apartment-feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .apartment-feature i {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            width: 25px;
+        }
+
+        .apartment-price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 20px 0;
+        }
+
+        /* Amenities Section */
+        .amenities {
+            background-color: var(--light);
+        }
+
+        .amenities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .amenity-card {
+            background-color: white;
+            padding: 35px 25px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .amenity-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .amenity-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background-color: var(--secondary);
+        }
+
+        .amenity-icon {
+            width: 70px;
+            height: 70px;
+            background-color: rgba(42, 110, 63, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--primary);
+            font-size: 1.8rem;
+            transition: var(--transition);
+        }
+
+        .amenity-card:hover .amenity-icon {
+            background-color: var(--primary);
+            color: white;
+            transform: rotate(15deg) scale(1.1);
+        }
+
+        /* Location Section */
+        .location {
+            background-color: white;
+        }
+
+        .location-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .location-map {
+            height: 450px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .location-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background-color: var(--light);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            height: 250px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            position: relative;
+            box-shadow: var(--shadow);
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(26, 71, 42, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-item-overlay {
+            opacity: 1;
+        }
+
+        .gallery-item-overlay i {
+            color: white;
+            font-size: 2.5rem;
+        }
+
+        /* Contact Form Section */
+        .contact-form-section {
+            background-color: white;
+            padding: 100px 0;
+        }
+
+        .contact-form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--light);
+            border-radius: var(--border-radius);
+            padding: 50px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .contact-form h2 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .contact-form h2:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .contact-form p {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--dark);
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(98, 136, 110, 0.1);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: var(--border-radius);
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-top: 20px;
+        }
+
+        .submit-btn:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(42, 110, 63, 0.3);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* WhatsApp Icon */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+            z-index: 999;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #128c7e;
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 80px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .footer-logo span {
+            color: var(--secondary);
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .footer-links h3,
+        .footer-contact h3 {
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-links h3:after,
+        .footer-contact h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-contact i {
+            color: var(--secondary);
+            margin-right: 10px;
+            width: 20px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+
+        .social-icon:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        /* Back to Home */
+        .back-home {
+            position: fixed;
+            bottom: 100px;
+            left: 30px;
+            z-index: 100;
+        }
+
+        .back-home a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .back-home a:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-5px);
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 1200px) {
+            h1 {
+                font-size: 3rem;
+            }
+            
+            h2 {
+                font-size: 2.4rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .location-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 15px 0;
+            }
+            
+            .hamburger {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                flex-direction: column;
+                align-items: center;
+                padding: 30px 0;
+                box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .apartments-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .back-home {
+                left: 15px;
+                bottom: 90px;
+            }
+            
+            .back-home a span {
+                display: none;
+            }
+            
+            .contact-form-container {
+                padding: 30px 20px;
+            }
+            
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 25px;
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Back to Home Button -->
+    <div class="back-home">
+        <a href="index.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Back to Home</span>
+        </a>
+    </div>
+
+    <!-- WhatsApp Icon -->
+    <a href="https://wa.me/919461228155?text=Hello!%20I'm%20interested%20in%20Om%20Residency%20apartments.%20Can%20you%20please%20provide%20more%20details%20about%20pricing%20and%20availability?" 
+       class="whatsapp-float" 
+       target="_blank"
+       id="whatsappBtn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-home logo-icon"></i>
+                    <div class="logo-text">Om <span>Residency</span></div>
+                </a>
+                
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#highlights">Highlights</a></li>
+                    <li><a href="#apartments">Apartments</a></li>
+                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#location">Location</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact-form">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate__animated animate__fadeInDown">Om <span>Residency</span></h1>
+                <p class="animate__animated animate__fadeInUp">Premium 2 & 3 BHK apartments designed for modern living. Experience luxury, comfort, and convenience in the heart of the city with world-class amenities and thoughtful design.</p>
+                
+                <div class="hero-btns animate__animated animate__fadeInUp">
+                    <a href="#apartments" class="btn">View Apartments</a>
+                    <a href="#contact-form" class="btn btn-primary">Book Site Visit</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Highlights -->
+    <section class="highlights" id="highlights">
+        <div class="container">
+            <div class="section-header">
+                <h2>Project Highlights</h2>
+                <p>Discover what makes Om Residency the perfect choice for modern living</p>
+            </div>
+            
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Prime Location</h3>
+                    <p>Strategically located in the heart of the city with excellent connectivity to schools, hospitals, and shopping centers.</p>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>24/7 Security</h3>
+                    <p>Round-the-clock security with CCTV surveillance, manned entry gates, and intercom facilities for complete safety.</p>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3>Clubhouse</h3>
+                    <p>State-of-the-art clubhouse with swimming pool, gymnasium, indoor games, and party hall for residents.</p>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Green Spaces</h3>
+                    <p>Beautifully landscaped gardens, children's play areas, and jogging tracks for a healthy lifestyle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apartments Section -->
+    <section class="apartments" id="apartments">
+        <div class="container">
+            <div class="section-header">
+                <h2>Apartment Types</h2>
+                <p>Choose from our thoughtfully designed 2 & 3 BHK apartments</p>
+            </div>
+            
+            <div class="apartments-grid">
+                <div class="apartment-card">
+                    <div class="apartment-img">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2058&q=80" alt="2 BHK Apartment">
+                    </div>
+                    <div class="apartment-content">
+                        <span class="apartment-type">Standard</span>
+                        <h3 class="apartment-title">2 BHK Apartment</h3>
+                        <p>Spacious 2 bedroom apartment with modern kitchen, living area, and balcony. Perfect for small families.</p>
+                        
+                        <div class="apartment-features">
+                            <div class="apartment-feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>950 sq.ft.</span>
+                            </div>
+                            <div class="apartment-feature">
+                                <i class="fas fa-bed"></i>
+                                <span>2 Bedrooms</span>
+                            </div>
+                            <div class="apartment-feature">
+                                <i class="fas fa-bath"></i>
+                                <span>2 Bathrooms</span>
+                            </div>
+                            <div class="apartment-feature">
+                                <i class="fas fa-vector-square"></i>
+                                <span>Balcony</span>
+                            </div>
+                        </div>
+                        
+                        <div class="apartment-price">₹ 45 Lakhs</div>
+                        <a href="#contact-form" class="btn" style="width: 100%;">Enquire Now</a>
+                    </div>
+                </div>
+                
+                <div class="apartment-card">
+                    <div class="apartment-img">
+                        <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="3 BHK Apartment">
+                    </div>
+                    <div class="apartment-content">
+                        <span class="apartment-type">Premium</span>
+                        <h3 class="apartment-title">3 BHK Apartment</h3>
+                        <p>Luxurious 3 bedroom apartment with spacious living area, modular kitchen, and large balcony with city view.</p>
+                        
+                        <div class="apartment-features">
+                            <div class="apartment-feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>1350 sq.ft.</span>
+                            </div>
+                            <div class="apartment-feature">
+                                <i class="fas fa-bed"></i>
+                                <span>3 Bedrooms</span>
+                            </div>
+                            <div class="apartment-feature">
+                                <i class="fas fa-bath"></i>
+                                <span>3 Bathrooms</span>
+                            </div>
+                            <div class="apartment-feature">
+                                <i class="fas fa-vector-square"></i>
+                                <span>2 Balconies</span>
+                            </div>
+                        </div>
+                        
+                        <div class="apartment-price">₹ 65 Lakhs</div>
+                        <a href="#contact-form" class="btn" style="width: 100%;">Enquire Now</a>
+                    </div>
+                </div>
+                
+                <div class="apartment-card">
+                    <div class="apartment-img">
+                        <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="3 BHK Luxury">
+                    </div>
+                    <div class="apartment-content">
+                        <span class="apartment-type">Luxury</span>
+                        <h3 class="apartment-title">3 BHK Luxury</h3>
+                        <p>Premium 3 bedroom apartment with wooden flooring, premium fixtures, and panoramic views from corner unit.</p>
+                        
+                        <div class="apartment-features">
+                            <div class="apartment-feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>1550 sq.ft.</span>
+                            </div>
+                            <div class="apartment-feature">
+                                <i class="fas fa-bed"></i>
+                                <span>3 Bedrooms + Study</span>
+                            </div>
+                            <div class="apartment-feature">
+                                <i class="fas fa-bath"></i>
+                                <span>3.5 Bathrooms</span>
+                            </div>
+                            <div class="apartment-feature">
+                                <i class="fas fa-vector-square"></i>
+                                <span>Wrap-around Balcony</span>
+                            </div>
+                        </div>
+                        
+                        <div class="apartment-price">₹ 85 Lakhs</div>
+                        <a href="#contact-form" class="btn" style="width: 100%;">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities" id="amenities">
+        <div class="container">
+            <div class="section-header">
+                <h2>World-Class Amenities</h2>
+                <p>Enjoy premium amenities designed for your comfort and convenience</p>
+            </div>
+            
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3>Swimming Pool</h3>
+                    <p>Olympic-sized swimming pool with separate kids' pool</p>
+                </div>
+                
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Fitness Center</h3>
+                    <p>Fully-equipped gym with modern equipment and trainers</p>
+                </div>
+                
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Landscaped Gardens</h3>
+                    <p>Beautifully maintained gardens and walking tracks</p>
+                </div>
+                
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Indoor Games</h3>
+                    <p>Table tennis, carrom, chess, and other indoor games</p>
+                </div>
+                
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Children's Play Area</h3>
+                    <p>Safe and modern play area for children</p>
+                </div>
+                
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>24/7 Security</h3>
+                    <p>CCTV surveillance and security personnel</p>
+                </div>
+                
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Water Supply</h3>
+                    <p>24/7 water supply with backup systems</p>
+                </div>
+                
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <h3>Power Backup</h3>
+                    <p>Complete power backup for common areas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-header">
+                <h2>Prime Location</h2>
+                <p>Strategically located for maximum convenience</p>
+            </div>
+            
+            <div class="location-content">
+                <div class="location-text">
+                    <h3>Connectivity & Accessibility</h3>
+                    <p>Om Residency is strategically located in the heart of the city with excellent connectivity to all major landmarks. Enjoy the convenience of having everything within reach while living in a peaceful residential community.</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4>Key Distances:</h4>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="margin-bottom: 10px; display: flex; align-items: center;">
+                                <i class="fas fa-check-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                                <span>5 mins from City Center</span>
+                            </li>
+                            <li style="margin-bottom: 10px; display: flex; align-items: center;">
+                                <i class="fas fa-check-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                                <span>10 mins from Railway Station</span>
+                            </li>
+                            <li style="margin-bottom: 10px; display: flex; align-items: center;">
+                                <i class="fas fa-check-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                                <span>15 mins from Airport</span>
+                            </li>
+                            <li style="margin-bottom: 10px; display: flex; align-items: center;">
+                                <i class="fas fa-check-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                                <span>2 mins from Major Schools</span>
+                            </li>
+                            <li style="margin-bottom: 10px; display: flex; align-items: center;">
+                                <i class="fas fa-check-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                                <span>5 mins from Hospitals</span>
+                            </li>
+                            <li style="margin-bottom: 10px; display: flex; align-items: center;">
+                                <i class="fas fa-check-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                                <span>3 mins from Shopping Malls</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="location-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3690.164228544896!2d74.44108207599926!3d22.335142379662026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3960225e00000001%3A0x2e8c5d9d7d3a1b8f!2sBanswara%2C%20Rajasthan!5e0!3m2!1sen!2sin!4v169876543210!5m2!1sen!2sin"
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Gallery</h2>
+                <p>Take a visual tour of Om Residency</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2058&q=80" alt="Living Room">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Bedroom">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1588854337221-4cf9fa96059c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Kitchen">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558036117-15e82a2c9a9a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Bathroom">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1549451371-64aa98a6f660?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Garden Area">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1592595896551-12b2d2205fa6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80" alt="Swimming Pool">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section" id="contact-form">
+        <div class="container">
+            <div class="contact-form-container">
+                <div class="contact-form">
+                    <div class="section-header">
+                        <h2>Get In Touch</h2>
+                        <p>Fill out the form below and our sales team will contact you shortly</p>
+                    </div>
+                    
+                    <!-- Success/Error Message Container -->
+                    <div id="formMessage" class="form-message"></div>
+                    
+                    <form id="enquiryForm">
+                        <!-- Web3Forms Hidden Fields -->
+                        <input type="hidden" name="access_key" value="fbe15572-f664-41ef-b876-026cec8a9c62">
+                        <input type="hidden" name="subject" value="New Enquiry - Om Residency">
+                        <input type="hidden" name="from_name" value="Om Residency Website">
+                        <input type="hidden" name="redirect" value="https://web3forms.com/success">
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="apartment">Apartment Type</label>
+                                <select id="apartment" name="apartment">
+                                    <option value="">Select apartment type</option>
+                                    <option value="2bhk">2 BHK Apartment</option>
+                                    <option value="3bhk">3 BHK Apartment</option>
+                                    <option value="3bhk-luxury">3 BHK Luxury</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your requirements or any questions you have..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" id="submitBtn">Submit Enquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="om-residency.html" class="footer-logo">Om <span>Residency</span></a>
+                    <p>A premium residential project by Maa Constructions offering luxury 2 & 3 BHK apartments with world-class amenities in the heart of the city.</p>
+                    
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Maa Constructions</a></li>
+                        <li><a href="vivanta-township.html">Vivanta Township</a></li>
+                        <li><a href="#highlights">Highlights</a></li>
+                        <li><a href="#apartments">Apartments</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Om Residency Sales Office, Banswara, Rajasthan</p>
+                    <p><i class="fas fa-phone-alt"></i> +91 9876543210</p>
+                    <p><i class="fas fa-envelope"></i> sales@omresidency.com</p>
+                    <p><i class="fas fa-clock"></i> Mon-Sat: 9:00 AM - 7:00 PM</p>
+                    <p><i class="fas fa-calendar-alt"></i> Site Visits by Appointment</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Om Residency. A Project by Maa Constructions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const header = document.getElementById('header');
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Mobile navigation toggle
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(item => {
+            item.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Gallery image zoom effect
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        galleryItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const imgSrc = item.querySelector('img').src;
+                const overlay = document.createElement('div');
+                overlay.style.position = 'fixed';
+                overlay.style.top = '0';
+                overlay.style.left = '0';
+                overlay.style.width = '100%';
+                overlay.style.height = '100%';
+                overlay.style.backgroundColor = 'rgba(0,0,0,0.9)';
+                overlay.style.zIndex = '3000';
+                overlay.style.display = 'flex';
+                overlay.style.alignItems = 'center';
+                overlay.style.justifyContent = 'center';
+                overlay.style.cursor = 'pointer';
+                
+                const img = document.createElement('img');
+                img.src = imgSrc;
+                img.style.maxWidth = '90%';
+                img.style.maxHeight = '90%';
+                img.style.borderRadius = '10px';
+                img.style.boxShadow = '0 20px 50px rgba(0,0,0,0.5)';
+                
+                overlay.appendChild(img);
+                document.body.appendChild(overlay);
+                document.body.style.overflow = 'hidden';
+                
+                overlay.addEventListener('click', () => {
+                    document.body.removeChild(overlay);
+                    document.body.style.overflow = 'auto';
+                });
+            });
+        });
+        
+        // Form submission handling with Web3Forms
+        const enquiryForm = document.getElementById('enquiryForm');
+        const formMessage = document.getElementById('formMessage');
+        const submitBtn = document.getElementById('submitBtn');
+        const apartmentSelect = document.getElementById('apartment');
+        const whatsappBtn = document.getElementById('whatsappBtn');
+        
+        if (enquiryForm) {
+            enquiryForm.addEventListener('submit', async function(e) {
+                e.preventDefault();
+                
+                const originalBtnText = submitBtn.innerHTML;
+                
+                // Show loading state
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+                submitBtn.disabled = true;
+                
+                // Hide any previous messages
+                formMessage.style.display = 'none';
+                formMessage.className = 'form-message';
+                
+                // Basic validation
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                const message = document.getElementById('message').value.trim();
+                
+                if (!name || !email || !phone || !message) {
+                    formMessage.innerHTML = '❌ Please fill in all required fields';
+                    formMessage.className = 'form-message error';
+                    formMessage.style.display = 'block';
+                    submitBtn.innerHTML = originalBtnText;
+                    submitBtn.disabled = false;
+                    return;
+                }
+                
+                // Email validation
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email)) {
+                    formMessage.innerHTML = '❌ Please enter a valid email address';
+                    formMessage.className = 'form-message error';
+                    formMessage.style.display = 'block';
+                    submitBtn.innerHTML = originalBtnText;
+                    submitBtn.disabled = false;
+                    return;
+                }
+                
+                // Phone validation (basic)
+                const phoneRegex = /^[0-9]{10}$/;
+                const cleanPhone = phone.replace(/\D/g, '');
+                if (cleanPhone.length !== 10) {
+                    formMessage.innerHTML = '❌ Please enter a valid 10-digit phone number';
+                    formMessage.className = 'form-message error';
+                    formMessage.style.display = 'block';
+                    submitBtn.innerHTML = originalBtnText;
+                    submitBtn.disabled = false;
+                    return;
+                }
+                
+                try {
+                    // Prepare form data for Web3Forms
+                    const formData = new FormData(enquiryForm);
+                    const object = Object.fromEntries(formData);
+                    
+                    // Format the data for better email presentation
+                    object.apartment = object.apartment || 'Not specified';
+                    
+                    // Send to Web3Forms
+                    const response = await fetch('https://api.web3forms.com/submit', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json'
+                        },
+                        body: JSON.stringify(object)
+                    });
+                    
+                    const result = await response.json();
+                    
+                    if (response.status === 200) {
+                        // Success
+                        formMessage.innerHTML = `
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="font-size: 1.5rem;"></i>
+                                <div>
+                                    <strong>✅ Thank You, ${name}!</strong><br>
+                                    Your enquiry has been submitted successfully. Our sales team will contact you at ${phone} within 24 hours.
+                                </div>
+                            </div>
+                        `;
+                        formMessage.className = 'form-message success';
+                        formMessage.style.display = 'block';
+                        
+                        // Reset form
+                        enquiryForm.reset();
+                        
+                        // Scroll to message
+                        formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        
+                        // Optional: Send WhatsApp notification to admin
+                        const apartmentType = document.querySelector('#apartment option:checked').text || 'Not specified';
+                        const whatsappMessage = `New enquiry from Om Residency website:\n\n👤 Name: ${name}\n📞 Phone: ${phone}\n📧 Email: ${email}\n🏠 Apartment: ${apartmentType}\n💬 Message: ${message.substring(0, 100)}${message.length > 100 ? '...' : ''}`;
+                        const whatsappUrl = `https://wa.me/919461228155?text=${encodeURIComponent(whatsappMessage)}`;
+                        
+                        // Uncomment the next line if you want to automatically open WhatsApp for admin notification
+                        // window.open(whatsappUrl, '_blank');
+                        
+                    } else {
+                        throw new Error(result.message || 'Something went wrong');
+                    }
+                    
+                } catch (error) {
+                    console.error('Form submission error:', error);
+                    formMessage.innerHTML = `
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <i class="fas fa-exclamation-circle" style="font-size: 1.5rem;"></i>
+                            <div>
+                                <strong>❌ Submission Failed</strong><br>
+                                ${error.message || 'Please try again or contact us directly at +91 9876543210'}
+                            </div>
+                        </div>
+                    `;
+                    formMessage.className = 'form-message error';
+                    formMessage.style.display = 'block';
+                    formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    
+                } finally {
+                    // Reset button state
+                    submitBtn.innerHTML = originalBtnText;
+                    submitBtn.disabled = false;
+                }
+            });
+        }
+        
+        // Update WhatsApp message when apartment is selected
+        if (apartmentSelect && whatsappBtn) {
+            apartmentSelect.addEventListener('change', function() {
+                const selectedOption = this.options[this.selectedIndex];
+                const apartmentType = selectedOption.text;
+                
+                if (apartmentType !== 'Select apartment type') {
+                    const message = `Hello! I'm interested in ${apartmentType} at Om Residency. Can you please provide more details about pricing and availability?`;
+                    whatsappBtn.href = `https://wa.me/919461228155?text=${encodeURIComponent(message)}`;
+                }
+            });
+        }
+        
+        // Update WhatsApp button on page load
+        if (whatsappBtn) {
+            const defaultMessage = `Hello! I'm interested in Om Residency apartments. Can you please provide more details about pricing and availability?`;
+            whatsappBtn.href = `https://wa.me/919461228155?text=${encodeURIComponent(defaultMessage)}`;
+        }
+    </script>
+</body>
+</html>
